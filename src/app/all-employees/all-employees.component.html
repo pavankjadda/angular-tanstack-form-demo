@@ -1,0 +1,31 @@
+<h3 class="content">All Employees</h3>
+<hr />
+<div class="content">
+	<!-- Basic HTML Table -->
+	<table>
+		<thead>
+			<tr>
+				<th>ID</th>
+				<th>First Name</th>
+				<th>Last Name</th>
+				<th>Email</th>
+				<th>Phone</th>
+				<th>Age</th>
+				<th>Actions</th>
+			</tr>
+		</thead>
+		<tbody>
+			@for (employee of employees(); track employee.id) {
+				<tr>
+					<td>{{ employee.id }}</td>
+					<td>{{ employee.firstName }}</td>
+					<td>{{ employee.lastName }}</td>
+					<td>{{ employee.email }}</td>
+					<td>{{ employee.phone }}</td>
+					<td>{{ employee.age }}</td>
+					<td><a routerLink="/edit/{{ employee.id }}">Edit</a></td>
+				</tr>
+			}
+		</tbody>
+	</table>
+</div>

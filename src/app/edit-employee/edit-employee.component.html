@@ -1,0 +1,50 @@
+<div>
+	<form (submit)="handleSubmit($event)">
+		<div>
+			<ng-container #fistName="field" [tanstackField]="form" name="firstName">
+				<label [for]="fistName.api.name">First Name:</label>
+				<input
+					(blur)="fistName.api.handleBlur()"
+					(input)="fistName.api.handleChange($any($event).target.value)"
+					[name]="fistName.api.name"
+					[value]="fistName.api.state.value" />
+			</ng-container>
+
+			<ng-container #lastName="field" [tanstackField]="form" name="lastName">
+				<label [for]="lastName.api.name">Last Name:</label>
+				<input
+					(blur)="lastName.api.handleBlur()"
+					(input)="lastName.api.handleChange($any($event).target.value)"
+					[name]="lastName.api.name"
+					[value]="lastName.api.state.value" />
+			</ng-container>
+
+			<ng-container #email="field" [tanstackField]="form" name="email">
+				<label [for]="email.api.name">Email:</label>
+				<input
+					(blur)="email.api.handleBlur()"
+					(input)="email.api.handleChange($any($event).target.value)"
+					[name]="email.api.name"
+					[value]="email.api.state.value" />
+			</ng-container>
+
+			<ng-container #phone="field" [tanstackField]="form" name="phone">
+				<label [for]="phone.api.name">Phone:</label>
+				<input
+					(blur)="phone.api.handleBlur()"
+					(input)="phone.api.handleChange($any($event).target.value)"
+					[name]="phone.api.name"
+					[value]="phone.api.state.value" />
+			</ng-container>
+			<ng-container #age="field" [tanstackField]="form" name="age">
+				<label [for]="age.api.name">Age:</label>
+				<input
+					(blur)="age.api.handleBlur()"
+					(input)="age.api.handleChange($any($event).target.value)"
+					[name]="age.api.name"
+					[value]="age.api.state.value" />
+			</ng-container>
+		</div>
+		<button type="submit">Submit</button>
+	</form>
+</div>
